@@ -1,0 +1,29 @@
+{
+  "name": "open-source-para-producto",
+  "version": "0.1.0",
+  "description": "Seis herramientas open source de fiar para el trabajo de producto y de diseño, con sus señales y sus avisos de seguridad.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/open-source-para-producto#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CardanSchool/open-source-para-producto.git"
+  },
+  "keywords": [
+    "open-source",
+    "product-management",
+    "design",
+    "awesome-list",
+    "ai-agents",
+    "agents-md",
+    "no-dependencies"
+  ],
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
